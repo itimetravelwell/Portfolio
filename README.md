@@ -1,4 +1,4 @@
-# Charles Jackson | UX Design & Research | Online Portfolio — Extracted Site
+# Charles | UX Design & Research | Online Portfolio — Extracted Site
 
 > **Source:** https://charlesdesignfor.me/
 > **Extracted:** September 24, 2026
